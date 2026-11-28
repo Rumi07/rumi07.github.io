@@ -16,7 +16,18 @@ redirect_from:
 <div class="research-statement" markdown="0">
   <h2 class="research-statement__label">Research</h2>
   <p class="research-statement__lead">
-    I am currently working on <em>multimodal and multitask foundation models</em> for cancer detection and surgical video analysis. My research interests span medical image and video segmentation, MRI and ultrasound analysis, foundation models, generative and causal machine learning, multimodal learning, large language models, reinforcement learning, AI agents, spatial and single-cell omics, and trustworthy AI. My goal is to develop clinically meaningful, interpretable, fair, and reliable AI methods for real-world biomedical and healthcare applications.
+   I am currently a Postdoctoral Scholar at the 
+<a href="https://med.stanford.edu/">Stanford University School of Medicine</a>, 
+working with <a href="https://profiles.stanford.edu/mirabela-rusu">Prof. Mirabela Rusu</a> 
+in the <a href="https://med.stanford.edu/rusulab.html">Laboratory for Integrative Personalized Medicine (PIMed)</a>. 
+My research focuses on <em>multimodal and multitask foundation models</em> 
+for cancer detection and surgical video analysis.
+
+My broader research interests include medical image and video analysis, 
+generative and causal AI, multimodal learning, large language models, 
+reinforcement learning, AI agents, and spatial and single-cell omics. 
+My goal is to develop interpretable, trustworthy, and clinically meaningful 
+AI for real-world biomedical and healthcare applications.
   </p>
 </div>
 
