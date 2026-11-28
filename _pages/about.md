@@ -18,7 +18,7 @@ redirect_from:
   <p class="research-statement__lead">
    I am currently a Postdoctoral Scholar at the 
 <a href="https://med.stanford.edu/">Stanford University School of Medicine</a>, 
-working with <a href="https://profiles.stanford.edu/mirabela-rusu">Prof. Mirabela Rusu</a> 
+working with <a href="https://profiles.stanford.edu/mirabela-rusu">Mirabela Rusu</a> 
 in the <a href="https://med.stanford.edu/rusulab.html">Laboratory for Integrative Personalized Medicine (PIMed)</a>. 
 My research focuses on <em>multimodal and multitask foundation models</em> 
 for cancer detection and surgical video analysis.
