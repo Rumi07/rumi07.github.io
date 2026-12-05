@@ -34,7 +34,7 @@ News
 ======
 
 <ul class="news-list">
-<li class="is-new"><span clss="badge-new">New</span>Awarded the NSF ACCESS Accelerate Grant as Principal Investigator (PI).</li>
+  <li class="is-new"><span clss="badge-new">New</span>Awarded the NSF ACCESS Accelerate Grant as Principal Investigator (PI).</li>
   <li class="is-new"><span class="badge-new">New</span> Selected as a Mentor at <a href = "https://www.wiml.org/">Women in Machine Learning (WiML)</a>.</li>
   <li class="is-new"><span class="badge-new">New</span> Started as a Postdoctoral Scholar at Stanford University.</li>
   <li class="is-new"><span class="badge-new">New</span> Completed Ph.D. in Computer Science from the University of Kentucky.</li>
